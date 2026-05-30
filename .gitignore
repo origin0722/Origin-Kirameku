@@ -9,6 +9,7 @@ out/
 build/
 !Kirameku-backend/admin/build/
 dist/
+!Kirameku-backend/admin/dist/
 
 # 环境变量
 .env

@@ -1,0 +1,1 @@
+import{E as e}from"./index-LYVq1AfU.js";var t=()=>e.request(`get`,`/api/site-config/list`),n=t=>e.request(`get`,`/api/site-config/${t}`),r=(t,n)=>e.request(`put`,`/api/site-config/${t}`,{data:n}),i=t=>e.request(`post`,`/api/site-config`,{data:t}),a=t=>e.request(`delete`,`/api/site-config/${t}`);export{r as a,n as i,a as n,t as r,i as t};
